@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Software Engineering — Unit-wise Questions</title>
+  <style>
+    :root{
+      --bg:#f9fbff; --card:#fff; --accent:#2563eb; --text:#0f172a;
+      --muted:#475569; --radius:12px;
+    }
+    body{
+      font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      background:linear-gradient(180deg,#f2f7ff 0%,var(--bg) 100%);
+      color:var(--text); margin:0; padding:24px;
+    }
+    .container{max-width:980px;margin:0 auto;}
+    header{display:flex;align-items:center;gap:16px;margin-bottom:18px;}
+    header h1{font-size:20px;margin:0}
+    header p{margin:0;color:var(--muted);font-size:13px}
+    .search{margin-left:auto}
+    input[type="search"]{
+      padding:8px 12px;border-radius:10px;border:1px solid #e6eefc;
+      outline:none;min-width:220px;background:#fff;
+    }
+
+    .unit{
+      background:var(--card);box-shadow:0 6px 18px rgba(16,24,40,0.06);
+      border-radius:var(--radius); padding:14px;margin-bottom:14px;overflow:hidden;
+    }
+    .unit header{display:flex;align-items:center;gap:12px;cursor:pointer}
+    .unit h2{font-size:16px;margin:0}
+    .meta{color:var(--muted);font-size:13px}
+    .questions{margin-top:12px;display:none;padding-left:14px}
+    .questions ol{padding-left:18px;margin:0}
+    .questions li{margin:8px 0;line-height:1.5;color:var(--text)}
+    .open .questions{display:block}
+    .toc{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+    .toc button{
+      background:transparent;border:1px solid #dbeafe;padding:6px 10px;border-radius:10px;
+      color:var(--accent);cursor:pointer;font-size:13px
+    }
+    .controls{display:flex;gap:8px;align-items:center;margin-top:8px}
+    .btn{
+      background:var(--accent);color:white;padding:8px 12px;border-radius:10px;border:none;cursor:pointer;
+      font-size:13px;
+    }
+    .mutebtn{background:#fff;border:1px solid #e6eefc;color:var(--accent);}
+    footer{margin-top:20px;color:var(--muted);font-size:13px;text-align:center}
+    @media (max-width:560px){
+      header{flex-direction:column;align-items:flex-start}
+      .search{margin-left:0;width:100%}
+      input[type="search"]{width:100%}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>Software Engineering — Unit-wise Questions</h1>
+        <p>Only questions — organized by unit (chapter). Use the search box to filter questions.</p>
+      </div>
+
+      <div class="search">
+        <input type="search" id="q" placeholder="Search questions (type a word) — e.g. 'testing'">
+      </div>
+    </header>
+
+    <div class="controls">
+      <button class="btn" id="expandAll">Expand All</button>
+      <button class="mutebtn" id="collapseAll">Collapse All</button>
+      <div style="margin-left:auto;color:var(--muted);font-size:13px">Total Units: 8</div>
+    </div>
+
+    <div class="toc" aria-hidden="true">
+      <button data-unit="1">Unit 1</button>
+      <button data-unit="2">Unit 2</button>
+      <button data-unit="3">Unit 3</button>
+      <button data-unit="4">Unit 4</button>
+      <button data-unit="5">Unit 5</button>
+      <button data-unit="6">Unit 6</button>
+      <button data-unit="7">Unit 7</button>
+      <button data-unit="8">Unit 8</button>
+    </div>
+
+    <!-- UNIT 1 -->
+    <section class="unit" id="unit-1" aria-labelledby="u1-title">
+      <header>
+        <h2 id="u1-title">Unit 1 — Introduction to Software Engineering</h2>
+        <div class="meta">Questions: 9</div>
+      </header>
+      <div class="questions">
+        <ol>
+          <li>What is software?</li>
+          <li>What are the types of software?</li>
+          <li>What are the characteristics of good software?</li>
+          <li>What are the attributes of good software?</li>
+          <li>What is software engineering?</li>
+          <li>What are software engineering costs?</li>
+          <li>What are the key challenges facing software engineering?</li>
+          <li>What is the relationship between systems engineering and software engineering?</li>
+          <li>What is the role of software engineering?</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- UNIT 2 -->
+    <section class="unit" id="unit-2" aria-labelledby="u2-title">
+      <header>
+        <h2 id="u2-title">Unit 2 — Software Development Process Models</h2>
+        <div class="meta">Questions: 17</div>
+      </header>
+      <div class="questions">
+        <ol>
+          <li>What is a software process?</li>
+          <li>What is a software process model?</li>
+          <li>Explain the waterfall model.</li>
+          <li>Explain evolutionary development.</li>
+          <li>What is component-based software engineering (CBSE)?</li>
+          <li>What is process iteration?</li>
+          <li>Explain incremental delivery.</li>
+          <li>Explain spiral development.</li>
+          <li>What is rapid software development?</li>
+          <li>What are agile methods?</li>
+          <li>What is extreme programming (XP)?</li>
+          <li>What is rapid application development (RAD)?</li>
+          <li>What is software prototyping?</li>
+          <li>What is Computer-Aided Software Engineering (CASE)?</li>
+          <li>What are CASE tools?</li>
+          <li>What is the classification of CASE tools?</li>
+          <li>Explain various software development process models.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- UNIT 3 -->
+    <section class="unit" id="unit-3" aria-labelledby="u3-title">
+      <header>
+        <h2 id="u3-title">Unit 3 — Software Requirement Analysis and Specification</h2>
+        <div class="meta">Questions: 23</div>
+      </header>
+      <div class="questions">
+        <ol>
+          <li>What are system and software requirements?</li>
+          <li>What are the types of software requirements?</li>
+          <li>What are functional and non-functional requirements?</li>
+          <li>What are domain requirements?</li>
+          <li>What are user requirements?</li>
+          <li>What is requirement elicitation?</li>
+          <li>What are the techniques of requirement elicitation?</li>
+          <li>What are viewpoints in requirement analysis?</li>
+          <li>What is interviewing in requirement gathering?</li>
+          <li>What are scenarios?</li>
+          <li>What are use-cases?</li>
+          <li>What is process modelling?</li>
+          <li>What is a physical DFD?</li>
+          <li>What is a logical DFD?</li>
+          <li>What is an Entity Relationship Diagram (ERD)?</li>
+          <li>What is a data dictionary?</li>
+          <li>What is requirement validation?</li>
+          <li>What is a software requirement specification (SRS)?</li>
+          <li>What is the structure of an SRS document?</li>
+          <li>What is feasibility analysis?</li>
+          <li>Explain the procedure of requirement analysis.</li>
+          <li>Prepare DFDs and a data dictionary. (question-style)</li>
+          <li>Explain the contents of a specification document.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- UNIT 4 -->
+    <section class="unit" id="unit-4" aria-labelledby="u4-title">
+      <header>
+        <h2 id="u4-title">Unit 4 — Software Design</h2>
+        <div class="meta">Questions: 17</div>
+      </header>
+      <div class="questions">
+        <ol>
+          <li>What are design concepts in software engineering?</li>
+          <li>What is abstraction?</li>
+          <li>What is software architecture?</li>
+          <li>What are design patterns?</li>
+          <li>What is modularity?</li>
+          <li>What is cohesion?</li>
+          <li>What is coupling?</li>
+          <li>What is information hiding?</li>
+          <li>What is functional independence?</li>
+          <li>What is refinement in design?</li>
+          <li>What is input and control design?</li>
+          <li>What is user interface (UI) design?</li>
+          <li>What are the elements of good UI design?</li>
+          <li>What are GUI features?</li>
+          <li>What are menus, scroll bars, windows, icons, panels, and messages in UI?</li>
+          <li>What are the important design considerations?</li>
+          <li>Prepare a UI design using UI concepts. (question-style)</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- UNIT 5 -->
+    <section class="unit" id="unit-5" aria-labelledby="u5-title">
+      <header>
+        <h2 id="u5-title">Unit 5 — Coding</h2>
+        <div class="meta">Questions: 6</div>
+      </header>
+      <div class="questions">
+        <ol>
+          <li>What are programming languages and development tools?</li>
+          <li>What are the steps in selecting languages and tools?</li>
+          <li>What are good programming practices?</li>
+          <li>What are coding standards?</li>
+          <li>Develop concepts on coding. (question-style)</li>
+          <li>Implement good programming practices. (question-style)</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- UNIT 6 -->
+    <section class="unit" id="unit-6" aria-labelledby="u6-title">
+      <header>
+        <h2 id="u6-title">Unit 6 — Software Testing and Quality Assurance</h2>
+        <div class="meta">Questions: 23</div>
+      </header>
+      <div class="questions">
+        <ol>
+          <li>What is verification and validation?</li>
+          <li>What are the techniques of testing?</li>
+          <li>What is black-box testing?</li>
+          <li>What is white-box testing?</li>
+          <li>What are inspections?</li>
+          <li>What are the levels of testing?</li>
+          <li>What is unit testing?</li>
+          <li>What is integration testing?</li>
+          <li>What is interface testing?</li>
+          <li>What is system testing?</li>
+          <li>What is alpha and beta testing?</li>
+          <li>What is regression testing?</li>
+          <li>What is testing strategy?</li>
+          <li>How to design test cases?</li>
+          <li>What are quality management activities?</li>
+          <li>What are product and process quality?</li>
+          <li>What are ISO9000 standards?</li>
+          <li>What is Capability Maturity Model (CMM)?</li>
+          <li>Define basic concepts in software testing.</li>
+          <li>Differentiate black box and white box testing.</li>
+          <li>Explain software testing strategies.</li>
+          <li>Explain quality-related concepts.</li>
+          <li>Discuss the procedure to achieve quality standards.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- UNIT 7 -->
+    <section class="unit" id="unit-7" aria-labelledby="u7-title">
+      <header>
+        <h2 id="u7-title">Unit 7 — Managing Software Projects</h2>
+        <div class="meta">Questions: 26</div>
+      </header>
+      <div class="questions">
+        <ol>
+          <li>What are the objectives of software project management?</li>
+          <li>Why is project management needed?</li>
+          <li>What are management activities?</li>
+          <li>What is project planning?</li>
+          <li>What is software size estimation?</li>
+          <li>What is function point analysis?</li>
+          <li>What is LOC (Line of Code) estimation?</li>
+          <li>What is productivity?</li>
+          <li>What is COCOMO II?</li>
+          <li>What is project scheduling?</li>
+          <li>What is a task network?</li>
+          <li>What is scheduling?</li>
+          <li>What is earned value analysis?</li>
+          <li>What is risk management?</li>
+          <li>What is reactive and proactive risk management?</li>
+          <li>What is software risk?</li>
+          <li>What is risk identification?</li>
+          <li>What is risk projection?</li>
+          <li>What is risk refinement?</li>
+          <li>What is risk mitigation, monitoring, and management?</li>
+          <li>What is RMMM?</li>
+          <li>What is managing people in software projects?</li>
+          <li>Describe project planning activities.</li>
+          <li>Estimate project duration and cost.</li>
+          <li>Explain project monitoring activities.</li>
+          <li>Describe the risk analysis process.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- UNIT 8 -->
+    <section class="unit" id="unit-8" aria-labelledby="u8-title">
+      <header>
+        <h2 id="u8-title">Unit 8 — Current Trends in Software Engineering</h2>
+        <div class="meta">Questions: 4</div>
+      </header>
+      <div class="questions">
+        <ol>
+          <li>What is software engineering for projects and products?</li>
+          <li>What is web engineering?</li>
+          <li>What is the agile process in modern software development?</li>
+          <li>Explain the current practices followed in software development.</li>
+        </ol>
+      </div>
+    </section>
+
+    <footer>
+      Generated: Unit-wise list of questions only. Use the search box to filter. If you'd like these as printable PDF or separate files (Word/PPT), ask "Export as PDF" or "Give me PPT".
+    </footer>
+  </div>
+
+  <script>
+    // Toggle unit open/close
+    document.querySelectorAll('.unit header').forEach(h=>{
+      h.addEventListener('click', e=>{
+        h.parentElement.classList.toggle('open');
+      });
+    });
+
+    // TOC quick open
+    document.querySelectorAll('.toc button').forEach(b=>{
+      b.addEventListener('click', ()=>{
+        const id = b.dataset.unit;
+        const el = document.getElementById('unit-'+id);
+        if(el) {
+          // collapse others
+          document.querySelectorAll('.unit').forEach(u=>u.classList.remove('open'));
+          el.classList.add('open');
+          el.scrollIntoView({behavior:'smooth',block:'start'});
+        }
+      });
+    });
+
+    // Expand / Collapse all
+    document.getElementById('expandAll').addEventListener('click', ()=>{
+      document.querySelectorAll('.unit').forEach(u=>u.classList.add('open'));
+    });
+    document.getElementById('collapseAll').addEventListener('click', ()=>{
+      document.querySelectorAll('.unit').forEach(u=>u.classList.remove('open'));
+    });
+
+    // Search filter
+    const search = document.getElementById('q');
+    search.addEventListener('input', ()=>{
+      const s = search.value.trim().toLowerCase();
+      if(!s){
+        document.querySelectorAll('.unit').forEach(u=>u.style.display='block');
+        return;
+      }
+      document.querySelectorAll('.unit').forEach(u=>{
+        const text = u.innerText.toLowerCase();
+        u.style.display = text.includes(s) ? 'block' : 'none';
+      });
+    });
+
+    // Keyboard: / to focus search
+    window.addEventListener('keydown', e=>{
+      if(e.key === '/' && document.activeElement.tagName !== 'INPUT' && document.activeElement.tagName !== 'TEXTAREA'){
+        e.preventDefault();
+        search.focus();
+      }
+    });
+  </script>
+</body>
+</html>
